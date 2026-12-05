@@ -1,13 +1,9 @@
 {
-  "name": "ivchenko-4",
+  "name": "node-intro",
   "version": "1.0.0",
-  "description": "Вступ до Node.js",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "test": "jest"
-  },
-  "devDependencies": {
-    "jest": "^29.7.0"
   }
 }
